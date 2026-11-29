@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunkstyle_my_wedding_site=self.webpackChunkstyle_my_wedding_site||[]).push([[691],{7200:function(e,t,n){n.r(t),n.d(t,{Head:function(){return d}});var l=n(7294),u=n(6765);t.default=()=>l.createElement(u.default,null);const d=()=>l.createElement("title",null,"Style My Wedding")}}]);
-//# sourceMappingURL=component---src-pages-index-tsx-19be1d074933b4450413.js.map

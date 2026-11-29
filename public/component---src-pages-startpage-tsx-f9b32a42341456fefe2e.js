@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunkstyle_my_wedding_site=self.webpackChunkstyle_my_wedding_site||[]).push([[334],{4140:function(e,t,n){n.r(t);var s=n(7294),a=n(7698);t.default=function(){const e=(0,a.N)();return s.createElement("div",{className:e.page},s.createElement("h1",{className:e.h1},"LET'S MAKE A MAGGIC WEDDING"),s.createElement("br",null))}}}]);
-//# sourceMappingURL=component---src-pages-startpage-tsx-f9b32a42341456fefe2e.js.map
